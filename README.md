@@ -8,11 +8,12 @@ I build web, mobile, and API automation frameworks from scratch and run them in 
 
 | Project | What it is |
 | --- | --- |
+| [Playwright Automation Framework](https://github.com/istiwiska/playwright-automation-framework) | Full source code. 27 UI and API test cases in TypeScript, run on Chromium, Firefox, and a mobile viewport with GitHub Actions. |
 | [AI-Assisted QA Dashboard](https://github.com/istiwiska/ai-qa-dashboard-case-study) | Drafts test cases from tickets, publishes them to Testmo, and generates Playwright web tests. Replaced a test design step that took 2 to 3 days per ticket. |
 | [QA AI Workspace](https://github.com/istiwiska/qa-ai-workspace-case-study) | In use at my workplace. Local assistant for requirement analysis, test cases, and bug analysis, with human approval built in. Playwright web script generation is experimental. |
 | [School Web Apps](https://github.com/istiwiska/school-web-apps-case-study) | Freelance work: a service portal and a teacher document drive |
 
-These are case studies, because the code and data belong to employers and clients.
+The last three are case studies, because the code and data belong to employers and clients.
 
 ## Tools
 
