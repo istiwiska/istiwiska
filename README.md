@@ -4,6 +4,16 @@ QA Automation Engineer and SDET in Jakarta, with 7+ years in fintech, logistics,
 
 I build web, mobile, and API automation frameworks from scratch and run them in CI/CD. I also build AI tools that help QA teams turn requirements into test cases. I work remotely with a Malaysia-based team.
 
+## Projects
+
+| Project | What it is |
+| --- | --- |
+| [AI-Assisted QA Dashboard](https://github.com/istiwiska/ai-qa-dashboard-case-study) | Drafts test cases from tickets and publishes them to Testmo. Replaced a step that took 2 to 3 days per ticket. |
+| [QA AI Workspace](https://github.com/istiwiska/qa-ai-workspace-case-study) | Local assistant for requirement analysis, test cases, and bug analysis, with human approval built in |
+| [School Web Apps](https://github.com/istiwiska/school-web-apps-case-study) | Freelance work: a service portal and a teacher document drive |
+
+These are case studies, because the code and data belong to employers and clients.
+
 ## Tools
 
 | Area | Tools |
